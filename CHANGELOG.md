@@ -3,10 +3,9 @@
 ## 0.7.0
 
 - Report loaded Angelica versions and explicitly unverified shader export, with pinned GTNH renderer compatibility findings and a practical shader-off recording workflow.
-
 - Add an isolated Java 8 agent adapter for the historical official ReplayMod 1.7.10-2.5.2 engine, with authenticated loopback recording/replay/camera and basic live-client controls.
-- Share Java 8-compatible HTTP/security, file-safety and JSON-validation source/tests between both versions, with Java 8/17 and Gson 2.2.4/2.10.1 contract checks.
-- Retain modern 1.20.1 engine/features while publishing a separate legacy artifact; both use the shared 0.7.0 version property, with explicit legacy capability limits and dependency provenance.
+- Share Java 8-compatible HTTP/security, file-safety and JSON-validation code between both versions.
+- Retain modern 1.20.1 engine/features with a separate legacy artifact and explicit legacy capability limits.
 
 ## 0.6.0
 
@@ -16,12 +15,11 @@
 - Combine native capture, hidden-window diagnostics and replay-scoped view distance from PR #3.
 - Add 32 separately scripted film actors with independent identities, real-player skins, scenes and cancellation.
 - Preserve actors and signed/default skins in replay packets; include a two-character Python filming/export example.
-- Target Forge 1.20.1 throughout the implementation, packaging and CI.
+- Target Forge 1.20.1.
 
 ## 0.5.0
 
 - Preserve hidden, unfocused startup through Forge's native window handoff and expose actual GLFW focus/visibility diagnostics.
-
 - Allow screen recovery while paused, retaining pause checks for every other action and sequence transition.
 - Add API v2 live actor state, bounded native movement/looking/use/attack, hotbar selection, permitted flight, and dismounting.
 - Add repeatable client-tick sequences with conditional waits, assertions, progress, cancellation, input cleanup, and tick/wall-time limits.
